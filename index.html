@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Syed Noman Shariq — Flutter App Developer & Frontend Developer</title>
+  <meta name="description" content="Portfolio of Syed Noman Shariq, a Flutter app developer and frontend developer from Pakistan. Flutter, Dart, React Native and Django projects." />
+  <meta name="theme-color" content="#06070c" />
+  <meta property="og:title" content="Syed Noman Shariq — Flutter App Developer" />
+  <meta property="og:description" content="Flutter app developer and frontend developer from Pakistan. Apps, web interfaces and clean digital experiences." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css?v=5" />
+</head>
+<body>
+  <!-- ============ PRELOADER ============ -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader__inner">
+      <div class="preloader__mark">
+        <span class="preloader__ring"></span>
+        <span class="preloader__ring preloader__ring--2"></span>
+        <span class="preloader__letters">NS</span>
+      </div>
+      <p class="preloader__name">Syed Noman Shariq</p>
+      <p class="preloader__role">Flutter App Developer</p>
+      <div class="preloader__bar"><span id="preloaderBar"></span></div>
+      <p class="preloader__percent" id="preloaderPercent">0%</p>
+    </div>
+  </div>
+
+  <!-- ============ PAGE BACKGROUND ============ -->
+  <div class="bg" aria-hidden="true">
+    <div class="bg__grid"></div>
+    <div class="bg__aurora bg__aurora--1"></div>
+    <div class="bg__aurora bg__aurora--2"></div>
+    <div class="bg__aurora bg__aurora--3"></div>
+    <div class="bg__noise"></div>
+  </div>
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+  <div class="scroll-progress" aria-hidden="true"><span id="scrollBar"></span></div>
+
+  <!-- ============ NAVBAR ============ -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a class="brand" href="#home" aria-label="Syed Noman Shariq — home">
+        <span class="brand__mark">NS</span>
+        <span class="brand__text">Noman<em>Shariq</em></span>
+      </a>
+
+      <nav class="nav__links" id="navLinks" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#work">Work</a>
+        <a href="#current">Current</a>
+        <a href="#github">GitHub</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav__actions">
+        <a class="btn btn--ghost btn--sm" href="https://github.com/NomanShariq" target="_blank" rel="noopener noreferrer">
+          <span>GitHub</span>
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+        </a>
+        <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero section" id="home">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <span class="status-pill reveal">
+            <span class="status-pill__dot"></span>
+            Available for new projects
+          </span>
+
+          <h1 class="hero__title reveal" data-delay="60">
+            <span class="hero__title-line">Syed Noman</span>
+            <span class="hero__title-line gradient-text">Shariq</span>
+          </h1>
+
+          <p class="hero__type reveal" data-delay="120">
+            <span class="hero__type-label">I am a</span>
+            <span class="typewriter">
+              <span id="typewriterText">Flutter App Developer</span><span class="typewriter__caret" aria-hidden="true"></span>
+            </span>
+          </p>
+
+          <p class="hero__intro reveal" data-delay="180">
+            I am a passionate Flutter app developer from Pakistan. I build modern applications
+            and creative digital experiences with clean interfaces, smooth motion and careful detail.
+          </p>
+
+          <div class="hero__cta reveal" data-delay="240">
+            <a class="btn btn--primary" href="#work">
+              <span>View my work</span>
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a class="btn btn--glass" href="#contact">
+              <span>Let's talk</span>
+            </a>
+          </div>
+
+          <ul class="hero__meta reveal" data-delay="300">
+            <li>
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>
+              Pakistan
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m8 12 3 3 5-6"/></svg>
+              Flutter &amp; Frontend
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero__visual reveal" data-delay="180">
+          <div class="hero__glow" aria-hidden="true"></div>
+
+          <div class="profile-card tilt">
+            <div class="profile-card__top">
+              <div class="profile-card__avatar">
+                <img src="assets/img/avatar.jpg" alt="Portrait of Syed Noman Shariq" width="460" height="460" />
+                <span class="profile-card__ring" aria-hidden="true"></span>
+              </div>
+              <div class="profile-card__id">
+                <p class="profile-card__name">Syed Noman Shariq</p>
+                <p class="profile-card__role">Flutter App Developer</p>
+              </div>
+            </div>
+
+            <div class="profile-card__code" aria-hidden="true">
+              <div class="code-line"><span class="c-keyword">class</span> <span class="c-class">Developer</span> {</div>
+              <div class="code-line indent"><span class="c-prop">focus</span> = <span class="c-str">'Flutter'</span>;</div>
+              <div class="code-line indent"><span class="c-prop">stack</span> = [<span class="c-str">'Dart'</span>, <span class="c-str">'React&nbsp;Native'</span>];</div>
+              <div class="code-line indent"><span class="c-prop">location</span> = <span class="c-str">'Pakistan'</span>;</div>
+              <div class="code-line">}</div>
+            </div>
+
+            <div class="profile-card__tags">
+              <span class="chip">Flutter</span>
+              <span class="chip">Dart</span>
+              <span class="chip">React Native</span>
+              <span class="chip">Django</span>
+            </div>
+          </div>
+
+          <div class="float-card float-card--repos">
+            <span class="float-card__value">29</span>
+            <span class="float-card__label">Public repos</span>
+          </div>
+          <div class="float-card float-card--stars">
+            <span class="float-card__value">48</span>
+            <span class="float-card__label">Stars earned</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="stats-strip reveal">
+          <div class="stat"><span class="stat__value">29</span><span class="stat__label">Public repositories</span></div>
+          <div class="stat"><span class="stat__value">48</span><span class="stat__label">Stars earned</span></div>
+          <div class="stat"><span class="stat__value">39</span><span class="stat__label">Contributions this year</span></div>
+          <div class="stat"><span class="stat__value">2021</span><span class="stat__label">On GitHub since</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track" id="marqueeTrack">
+        <span>Flutter</span><span class="marquee__dot">•</span>
+        <span>Dart</span><span class="marquee__dot">•</span>
+        <span>Python</span><span class="marquee__dot">•</span>
+        <span>React Native</span><span class="marquee__dot">•</span>
+        <span>Django</span><span class="marquee__dot">•</span>
+        <span>HTML5</span><span class="marquee__dot">•</span>
+        <span>CSS3</span><span class="marquee__dot">•</span>
+        <span>Bootstrap</span><span class="marquee__dot">•</span>
+        <span>MySQL</span><span class="marquee__dot">•</span>
+        <span>Git</span><span class="marquee__dot">•</span>
+        <span>Figma</span><span class="marquee__dot">•</span>
+      </div>
+    </div>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker">01 — About me</span>
+          <h2 class="section-title">A developer who cares about <span class="gradient-text">how it feels</span></h2>
+        </div>
+
+        <div class="about grid-2">
+          <div class="about__text">
+            <p class="lead reveal">
+              I am a passionate Flutter App Developer from Pakistan, interested in building
+              modern applications and creative digital experiences.
+            </p>
+            <p class="reveal" data-delay="80">
+              I like work that sits between design and code: screens that feel fast, layouts that
+              stay clean on every screen size, and small motion details that make an app feel
+              finished. My main tool is Flutter with Dart, and I often build the interfaces around
+              it with HTML, CSS and Django.
+            </p>
+            <p class="reveal" data-delay="140">
+              Right now I am working on a YouTube Replica web app and coding in React Native.
+              I share every project on GitHub, and each one is a step to becoming a better engineer.
+            </p>
+
+            <div class="about__facts reveal" data-delay="200">
+              <div class="fact">
+                <span class="fact__label">Location</span>
+                <span class="fact__value">Pakistan</span>
+              </div>
+              <div class="fact">
+                <span class="fact__label">Main focus</span>
+                <span class="fact__value">Flutter apps</span>
+              </div>
+              <div class="fact">
+                <span class="fact__label">Currently coding in</span>
+                <span class="fact__value">React Native</span>
+              </div>
+              <div class="fact">
+                <span class="fact__label">Also builds with</span>
+                <span class="fact__value">Django &amp; Web</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about__cards">
+            <article class="mini-card reveal" data-delay="120">
+              <span class="mini-card__icon">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M11 18.5h2"/></svg>
+              </span>
+              <h3>Mobile apps</h3>
+              <p>Cross-platform apps in Flutter, with clean architecture and interfaces that scale.</p>
+            </article>
+            <article class="mini-card reveal" data-delay="180">
+              <span class="mini-card__icon">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="2.5" y="4" width="19" height="14" rx="3"/><path d="M2.5 9h19M8 21h8"/></svg>
+              </span>
+              <h3>Frontends</h3>
+              <p>Responsive layouts with HTML, CSS, Bootstrap and modern JavaScript behaviour.</p>
+            </article>
+            <article class="mini-card reveal" data-delay="240">
+              <span class="mini-card__icon">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 3v18M3 12h18" opacity=".2"/><circle cx="12" cy="12" r="3.2"/><circle cx="12" cy="12" r="8.4"/></svg>
+              </span>
+              <h3>Learning in public</h3>
+              <p>Every project goes on GitHub, from small practice builds to full apps.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker">02 — Skills</span>
+          <h2 class="section-title">Technologies &amp; <span class="gradient-text">tools I use</span></h2>
+          <p class="section-sub">The stack behind my apps and web projects.</p>
+        </div>
+
+        <div class="skills">
+          <article class="skill reveal" style="--brand:#54c5f8">
+            <span class="skill__icon skill--flutter" aria-hidden="true"></span>
+            <h3>Flutter</h3><p>Mobile framework</p>
+          </article>
+          <article class="skill reveal" style="--brand:#0175c2">
+            <span class="skill__icon skill--dart" aria-hidden="true"></span>
+            <h3>Dart</h3><p>Language</p>
+          </article>
+          <article class="skill reveal" style="--brand:#3776ab">
+            <span class="skill__icon skill--python" aria-hidden="true"></span>
+            <h3>Python</h3><p>Backend &amp; scripts</p>
+          </article>
+          <article class="skill reveal" style="--brand:#61dafb">
+            <span class="skill__icon skill--react" aria-hidden="true"></span>
+            <h3>React Native</h3><p>Cross-platform apps</p>
+          </article>
+          <article class="skill reveal" style="--brand:#44b78b">
+            <span class="skill__icon skill--django" aria-hidden="true"></span>
+            <h3>Django</h3><p>Web framework</p>
+          </article>
+          <article class="skill reveal" style="--brand:#e34f26">
+            <span class="skill__icon skill--html5" aria-hidden="true"></span>
+            <h3>HTML5</h3><p>Markup</p>
+          </article>
+          <article class="skill reveal" style="--brand:#2965f1">
+            <span class="skill__icon skill--css" aria-hidden="true"></span>
+            <h3>CSS3</h3><p>Styling &amp; layout</p>
+          </article>
+          <article class="skill reveal" style="--brand:#7952b3">
+            <span class="skill__icon skill--bootstrap" aria-hidden="true"></span>
+            <h3>Bootstrap</h3><p>UI toolkit</p>
+          </article>
+          <article class="skill reveal" style="--brand:#4479a1">
+            <span class="skill__icon skill--mysql" aria-hidden="true"></span>
+            <h3>MySQL</h3><p>Database</p>
+          </article>
+          <article class="skill reveal" style="--brand:#f05032">
+            <span class="skill__icon skill--git" aria-hidden="true"></span>
+            <h3>Git</h3><p>Version control</p>
+          </article>
+          <article class="skill reveal" style="--brand:#f24e1e">
+            <span class="skill__icon skill--figma" aria-hidden="true"></span>
+            <h3>Figma</h3><p>Design &amp; handoff</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section" id="work">
+      <div class="container">
+        <div class="section-head section-head--row reveal">
+          <div>
+            <span class="kicker">03 — Featured projects</span>
+            <h2 class="section-title">Work from my <span class="gradient-text">GitHub</span></h2>
+            <p class="section-sub">Real repositories, real screenshots and the stack behind each one.</p>
+          </div>
+          <a class="btn btn--glass btn--sm" href="https://github.com/NomanShariq?tab=repositories" target="_blank" rel="noopener noreferrer">
+            <span>All repositories</span>
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+          </a>
+        </div>
+
+        <div class="filters reveal" id="projectFilters" role="tablist" aria-label="Filter projects"></div>
+        <div class="projects" id="projectGrid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- ============ CURRENT PROJECT ============ -->
+    <section class="section" id="current">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker">04 — Now building</span>
+          <h2 class="section-title">The project on my <span class="gradient-text">screen today</span></h2>
+        </div>
+
+        <div class="current reveal" id="currentProject"></div>
+      </div>
+    </section>
+
+    <!-- ============ GITHUB ============ -->
+    <section class="section" id="github">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker">05 — GitHub</span>
+          <h2 class="section-title">Code, activity and <span class="gradient-text">numbers</span></h2>
+          <p class="section-sub">Data from my public profile, github.com/NomanShariq.</p>
+        </div>
+
+        <div class="github">
+          <aside class="github__side">
+            <div class="panel panel--stat reveal">
+              <div class="panel__head">
+                <span class="panel__label">Contributions</span>
+                <span class="badge badge--live">This year</span>
+              </div>
+              <p class="big-number">39</p>
+              <p class="panel__note">contributions in the last year</p>
+              <a class="link-arrow" href="https://github.com/NomanShariq" target="_blank" rel="noopener noreferrer">
+                Open contribution graph
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+              </a>
+            </div>
+
+            <div class="panel reveal" data-delay="100">
+              <div class="panel__head">
+                <span class="panel__label">Languages</span>
+                <span class="panel__hint">Public repositories</span>
+              </div>
+              <div class="langs" id="languageList"></div>
+            </div>
+
+            <div class="panel panel--profile reveal" data-delay="160">
+              <div class="panel__head">
+                <span class="panel__label">Profile</span>
+              </div>
+              <p class="repo-stat"><strong>29</strong> public repositories</p>
+              <p class="repo-stat"><strong>48</strong> stars earned</p>
+              <p class="repo-stat"><strong>8</strong> followers</p>
+              <p class="repo-stat"><strong>2021</strong> joined GitHub</p>
+            </div>
+          </aside>
+
+          <div class="github__main">
+            <div class="repos" id="repoGrid"></div>
+            <a class="repos__all" href="https://github.com/NomanShariq?tab=repositories" target="_blank" rel="noopener noreferrer">
+              <span>View all 29 repositories on GitHub</span>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SOCIAL ============ -->
+    <section class="section" id="social">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker">06 — Social</span>
+          <h2 class="section-title">Find me <span class="gradient-text">online</span></h2>
+          <p class="section-sub">Code on GitHub, updates on Instagram, work on LinkedIn.</p>
+        </div>
+        <div class="socials" id="socialGrid"></div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section section--contact" id="contact">
+      <div class="container">
+        <div class="contact reveal">
+          <span class="kicker">07 — Contact</span>
+          <h2 class="contact__title">
+            Let's build something<br />
+            <span class="gradient-text">worth using.</span>
+          </h2>
+          <p class="contact__text">
+            I am open to app work, frontend projects and new ideas. Send me a message on LinkedIn
+            or Instagram, and I will reply as soon as I can.
+          </p>
+
+          <div class="contact__actions">
+            <a class="btn btn--primary btn--lg" href="https://linkedin.com/in/noman-shariq-15b490220" target="_blank" rel="noopener noreferrer">
+              <span>Message me on LinkedIn</span>
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a class="btn btn--glass btn--lg" href="https://instagram.com/nomanshariq._" target="_blank" rel="noopener noreferrer">
+              <span>Instagram</span>
+            </a>
+          </div>
+
+          <div class="contact__info">
+            <div class="contact__item">
+              <span class="contact__item-label">Based in</span>
+              <span class="contact__item-value">Pakistan</span>
+            </div>
+            <div class="contact__item">
+              <span class="contact__item-label">Working on</span>
+              <span class="contact__item-value">YouTube Replica web app</span>
+            </div>
+            <div class="contact__item">
+              <span class="contact__item-label">Response</span>
+              <span class="contact__item-value">LinkedIn &amp; Instagram DMs</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="brand__mark">NS</span>
+        <div>
+          <p class="footer__name">Syed Noman Shariq</p>
+          <p class="footer__role">Flutter App Developer | Frontend Developer</p>
+        </div>
+      </div>
+      <div class="footer__links">
+        <a href="https://github.com/NomanShariq" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://linkedin.com/in/noman-shariq-15b490220" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://instagram.com/nomanshariq._" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://fb.com/syednoman.shariq" target="_blank" rel="noopener noreferrer">Facebook</a>
+      </div>
+      <p class="footer__copy">© <span id="year">2026</span> Syed Noman Shariq. Built with HTML, CSS and JavaScript.</p>
+    </div>
+    <a class="to-top" href="#home" aria-label="Back to top">
+      <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+    </a>
+  </footer>
+
+  <noscript>
+    <p style="text-align:center;padding:2rem;color:#9aa3b2">Please enable JavaScript to see the project cards.</p>
+  </noscript>
+
+  <script src="assets/js/data.js?v=3" defer></script>
+  <script src="assets/js/main.js?v=3" defer></script>
+</body>
+</html>
