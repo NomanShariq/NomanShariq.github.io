@@ -920,6 +920,80 @@ button { font: inherit; color: inherit; }
 .mini-card h3 { font-size: 15.5px; font-weight: 600; }
 .mini-card p { color: var(--muted); font-size: 13.5px; line-height: 1.7; margin-top: 7px; }
 
+/* ---------- Education ---------- */
+.edu-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.edu-card {
+  position: relative;
+  padding: 26px;
+  border-radius: var(--radius);
+  border: 1px solid var(--stroke);
+  background: linear-gradient(160deg, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.012));
+  backdrop-filter: blur(14px);
+  overflow: hidden;
+  transition: transform 0.45s var(--ease), border-color 0.4s ease;
+}
+
+.edu-card::before {
+  content: "";
+  position: absolute;
+  top: -60%; right: -30%;
+  width: 220px; height: 220px;
+  background: radial-gradient(circle, rgba(124, 92, 255, 0.22), transparent 65%);
+  opacity: 0;
+  transition: opacity 0.45s ease;
+  pointer-events: none;
+}
+
+.edu-card:hover { transform: translateY(-4px); border-color: rgba(255, 255, 255, 0.18); }
+.edu-card:hover::before { opacity: 1; }
+
+.edu-card > * { position: relative; }
+
+.edu-card__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.edu-card__icon {
+  display: grid;
+  place-items: center;
+  width: 42px; height: 42px;
+  border-radius: 12px;
+  color: #c7d2fe;
+  background: linear-gradient(150deg, rgba(124, 92, 255, 0.28), rgba(34, 211, 238, 0.12));
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.edu-card__badge {
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(124, 92, 255, 0.35);
+  background: rgba(124, 92, 255, 0.12);
+  color: #c9d4ff;
+  font-size: 10.5px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.edu-card__badge--done {
+  border-color: rgba(52, 211, 153, 0.35);
+  background: rgba(52, 211, 153, 0.1);
+  color: #a7f3d0;
+}
+
+.edu-card h3 { font-size: 17px; font-weight: 600; }
+.edu-card__org { color: #c7d2fe; font-size: 13.5px; margin-top: 6px; }
+.edu-card p:not(.edu-card__org) { color: var(--muted); font-size: 13.5px; line-height: 1.7; margin-top: 10px; }
+
 /* ---------- 9. Skills ---------- */
 .skills {
   display: grid;
@@ -1767,6 +1841,7 @@ button { font: inherit; color: inherit; }
   .skills { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
   .github__side { grid-template-columns: 1fr; }
   .about__facts { grid-template-columns: 1fr; }
+  .edu-grid { grid-template-columns: 1fr; }
   .section-title { font-size: clamp(1.7rem, 7vw, 2.2rem); }
   .contact { padding: 34px 22px; border-radius: 24px; }
   .contact__info { flex-direction: column; }
